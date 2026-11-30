@@ -24,5 +24,5 @@ The trickiest part of building with LLMs is getting consistent data back for cha
 
 1. **Clone the repo**
    ```bash
-  git clone https://github.com/YOUR_USERNAME/pitchforge-ai.git
-cd pitchforge-ai
+ git clone https://github.com/harshhcreates-1624/PitchForge.git
+cd PitchForge
